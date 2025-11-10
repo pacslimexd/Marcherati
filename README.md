@@ -6,7 +6,9 @@ The "_Marcherati_" is a digital logic design project that implements sequential 
 ---
 
 ## 🤝 Inspiration
-The name is a _portmanteau_ of the Nissan March and a Maserati. It started as an inside joke honoring one of my best friend's reliable Nissan March that we decided deserved some high-end flair or as we say in Mexico: "Hay que tunearlo". (Thank you Dani for the inpsiration)
+The name is a _portmanteau_ of the Nissan March and a Maserati. It started as an inside joke honoring one of my best friend's reliable Nissan March that we decided deserved some high-end flair or as we say in Mexico: "hay que tunearlo". (basically, let’s give it a glow-up)
+
+(Thank you Dani T. for the inpsiration)
 
 ## See it in Action
 Check out the original hardware implementation running on a DE10-Lite FPGA:
